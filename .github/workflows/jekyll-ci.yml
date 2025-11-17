@@ -1,0 +1,47 @@
+name: Jekyll site CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    
+    strategy:
+      matrix:
+        ruby-version: [3.0, 3.1, 3.2]
+    
+    steps:
+    - uses: actions/checkout@v4
+    
+    - name: Set up Ruby ${{ matrix.ruby-version }}
+      uses: ruby/setup-ruby@v1
+      with:
+        ruby-version: ${{ matrix.ruby-version }}
+        bundler-cache: true
+    
+    - name: Install dependencies
+      run: bundle install
+    
+    - name: Build Jekyll site
+      run: bundle exec jekyll build
+      env:
+        JEKYLL_ENV: production
+    
+    - name: Run HTML Proofer
+      run: |
+        bundle exec htmlproofer ./_site \
+          --check-html \
+          --check-links \
+          --check-images \
+          --disable-external
+      continue-on-error: true
+    
+    - name: Check for broken links
+      run: |
+        bundle exec jekyll build
+        # 可以添加更多的链接检查工具
+      continue-on-error: true

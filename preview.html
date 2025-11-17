@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的酷炫博客 - 现代化个人博客</title>
+    <meta name="description" content="一个使用 Jekyll 构建的现代化个人博客，分享技术见解和生活感悟">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/main.scss">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="/">我的酷炫博客</a>
+            </div>
+            <div class="nav-menu">
+                <a href="/" class="nav-link">首页</a>
+                <a href="/about/" class="nav-link">关于</a>
+                <a href="/archive/" class="nav-link">归档</a>
+                <a href="/tags/" class="nav-link">标签</a>
+            </div>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="gradient-text">欢迎来到我的博客</span>
+                </h1>
+                <p class="hero-subtitle">分享技术、记录生活、探索世界</p>
+                <div class="hero-buttons">
+                    <a href="/archive/" class="btn btn-primary">浏览文章</a>
+                    <a href="/about/" class="btn btn-secondary">了解更多</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-shapes">
+                    <div class="shape shape-1"></div>
+                    <div class="shape shape-2"></div>
+                    <div class="shape shape-3"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Featured Posts -->
+    <section class="featured-posts">
+        <div class="container">
+            <h2 class="section-title">精选文章</h2>
+            <div class="posts-grid">
+                <article class="post-card">
+                    <div class="post-image">
+                        <div class="post-image-placeholder">
+                            <i class="fas fa-image"></i>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">2024-01-15</span>
+                            <span class="post-category">博客</span>
+                        </div>
+                        <h3 class="post-title">
+                            <a href="/2024/01/15/welcome-to-my-blog/">欢迎来到我的新博客</a>
+                        </h3>
+                        <p class="post-excerpt">经过精心设计和开发，我的个人博客终于上线了。这里将成为我分享技术见解、记录生活感悟、探索新知识的数字空间...</p>
+                        <a href="/2024/01/15/welcome-to-my-blog/" class="read-more">阅读更多 →</a>
+                    </div>
+                </article>
+                
+                <article class="post-card">
+                    <div class="post-image">
+                        <div class="post-image-placeholder">
+                            <i class="fas fa-code"></i>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">2024-01-16</span>
+                            <span class="post-category">技术</span>
+                        </div>
+                        <h3 class="post-title">
+                            <a href="/2024/01/16/jekyll-blog-tutorial/">Jekyll 博客搭建完全指南</a>
+                        </h3>
+                        <p class="post-excerpt">想拥有一个属于自己的个人博客吗？本教程将手把手教你使用 Jekyll 和 GitHub Pages 搭建一个现代化的个人博客，完全免费且无需购买域名...</p>
+                        <a href="/2024/01/16/jekyll-blog-tutorial/" class="read-more">阅读更多 →</a>
+                    </div>
+                </article>
+                
+                <article class="post-card">
+                    <div class="post-image">
+                        <div class="post-image-placeholder">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <div class="post-meta">
+                            <span class="post-date">2024-01-17</span>
+                            <span class="post-category">前端</span>
+                        </div>
+                        <h3 class="post-title">
+                            <a href="/2024/01/17/frontend-best-practices/">前端开发最佳实践：2024 年完整指南</a>
+                        </h3>
+                        <p class="post-excerpt">随着前端技术的快速发展，2024年的前端开发已经变得更加复杂和强大。本文将为你梳理最新的前端开发最佳实践...</p>
+                        <a href="/2024/01/17/frontend-best-practices/" class="read-more">阅读更多 →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Posts -->
+    <section class="recent-posts">
+        <div class="container">
+            <h2 class="section-title">最新文章</h2>
+            <div class="posts-list">
+                <article class="post-item">
+                    <div class="post-date">
+                        <span class="date-day">15</span>
+                        <span class="date-month">Jan</span>
+                    </div>
+                    <div class="post-info">
+                        <h3 class="post-title">
+                            <a href="/2024/01/15/welcome-to-my-blog/">欢迎来到我的新博客</a>
+                        </h3>
+                        <p class="post-excerpt">经过精心设计和开发，我的个人博客终于上线了。这里将成为我分享技术见解、记录生活感悟、探索新知识的数字空间...</p>
+                        <div class="post-tags">
+                            <span class="tag">欢迎</span>
+                            <span class="tag">新开始</span>
+                            <span class="tag">博客</span>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="post-item">
+                    <div class="post-date">
+                        <span class="date-day">16</span>
+                        <span class="date-month">Jan</span>
+                    </div>
+                    <div class="post-info">
+                        <h3 class="post-title">
+                            <a href="/2024/01/16/jekyll-blog-tutorial/">Jekyll 博客搭建完全指南</a>
+                        </h3>
+                        <p class="post-excerpt">想拥有一个属于自己的个人博客吗？本教程将手把手教你使用 Jekyll 和 GitHub Pages 搭建一个现代化的个人博客...</p>
+                        <div class="post-tags">
+                            <span class="tag">Jekyll</span>
+                            <span class="tag">GitHub Pages</span>
+                            <span class="tag">教程</span>
+                        </div>
+                    </div>
+                </article>
+                
+                <article class="post-item">
+                    <div class="post-date">
+                        <span class="date-day">17</span>
+                        <span class="date-month">Jan</span>
+                    </div>
+                    <div class="post-info">
+                        <h3 class="post-title">
+                            <a href="/2024/01/17/frontend-best-practices/">前端开发最佳实践：2024 年完整指南</a>
+                        </h3>
+                        <p class="post-excerpt">随着前端技术的快速发展，2024年的前端开发已经变得更加复杂和强大...</p>
+                        <div class="post-tags">
+                            <span class="tag">前端</span>
+                            <span class="tag">最佳实践</span>
+                            <span class="tag">2024</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <div class="text-center">
+                <a href="/archive/" class="btn btn-outline">查看所有文章</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">关于我</h2>
+                    <p>这里是你的个人介绍，可以写一些关于你自己的信息，比如你的专业背景、兴趣爱好、技术栈等等。</p>
+                    <p>让访客更好地了解你，建立个人品牌形象。</p>
+                    <a href="/about/" class="btn btn-primary">了解更多</a>
+                </div>
+                <div class="about-image">
+                    <div class="avatar-container">
+                        <img src="https://trae-api-sg.mchost.guru/api/ide/v1/text_to_image?prompt=modern%20minimalist%20avatar%20icon%20with%20gradient%20colors%20and%20geometric%20shapes&image_size=square" alt="头像" class="avatar">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>我的酷炫博客</h3>
+                <p>一个使用 Jekyll 构建的现代化个人博客</p>
+            </div>
+            <div class="footer-section">
+                <h4>快速链接</h4>
+                <ul>
+                    <li><a href="/">首页</a></li>
+                    <li><a href="/about/">关于我</a></li>
+                    <li><a href="/archive/">文章归档</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>联系我</h4>
+                <div class="social-links">
+                    <a href="https://github.com/your-github-username" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://twitter.com/your-twitter-username" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="https://linkedin.com/in/your-linkedin-username" target="_blank"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 我的酷炫博客. 由 <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> 强力驱动.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

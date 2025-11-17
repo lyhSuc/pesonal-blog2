@@ -1,0 +1,80 @@
+# 现代化博客配置
+# Modern Blog Configuration
+
+title: "我的现代化博客"                    # 博客标题
+description: "一个专注于技术分享和个人成长的现代化博客"  # 博客描述
+author: "博客作者"                      # 作者名称
+email: "blog@example.com"              # 联系邮箱
+baseurl: ""                            # 子路径（如果有）
+url: "https://your-username.github.io" # GitHub Pages 地址
+
+# 构建设置
+markdown: kramdown                     # Markdown 解析器
+highlighter: rouge                     # 代码高亮器
+permalink: /:categories/:title/       # 文章链接格式
+
+# 分页设置
+paginate: 6                           # 每页显示文章数
+paginate_path: "/page:num/"           # 分页路径格式
+
+# 插件配置
+plugins:
+  - jekyll-feed                       # RSS 订阅
+  - jekyll-sitemap                    # 站点地图
+  - jekyll-paginate                   # 分页功能
+  - jekyll-seo-tag                    # SEO 优化
+
+# 集合配置
+collections:
+  posts:
+    output: true
+    permalink: /:collection/:name/
+
+# 默认配置
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      author: "你的名字"
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+
+# 社交链接配置
+social:
+  github: "your-github-username"       # GitHub 用户名 - 请替换为你的GitHub用户名
+  twitter: ""                            # Twitter 用户名（可选）
+  linkedin: ""                           # LinkedIn 用户名（可选）
+
+# 主题配置 - 现代化配色
+theme_color: "#6366f1"                # 主色调 (靛蓝)
+accent_color: "#f59e0b"                # 强调色 (琥珀)
+text_color: "#1f2937"                 # 文字颜色 (深灰)
+background_color: "#ffffff"            # 背景颜色 (白色)
+
+# 功能配置
+disqus: ""                              # Disqus 评论系统（可选）
+google_analytics: ""                   # Google Analytics 4 跟踪 ID（可选）
+
+# 现代化设置
+show_excerpts: true                    # 显示文章摘要
+show_related: true                     # 显示相关文章
+future: false                           # 不发布未来日期的文章
+
+# 时区设置
+timezone: Asia/Shanghai                # 时区设置
+
+# 插件配置
+jekyll-archives:
+  enabled: all
+  layouts:
+    year: archive-year
+    month: archive-month
+    day: archive-day
+  permalinks:
+    year: '/:year/'
+    month: '/:year/:month/'
+    day: '/:year/:month/:day/'
