@@ -6,7 +6,7 @@ description: "一个专注于技术分享和个人成长的现代化博客"  # �
 author: "博客作者"                      # 作者名称
 email: "blog@example.com"              # 联系邮箱
 baseurl: ""                            # 子路径（如果有）
-url: "https://your-username.github.io" # GitHub Pages 地址
+url: "https://lyh.github.io" # GitHub Pages 地址 - 已配置为个人站点
 
 # 构建设置
 markdown: kramdown                     # Markdown 解析器
@@ -23,6 +23,20 @@ plugins:
   - jekyll-sitemap                    # 站点地图
   - jekyll-paginate                   # 分页功能
   - jekyll-seo-tag                    # SEO 优化
+
+# GitHub Pages 兼容配置
+# 注意：GitHub Pages 只支持部分插件，请确保使用的插件在支持列表中
+# 支持的插件列表：https://pages.github.com/versions/
+
+# 安全设置
+safe: true
+lsi: false
+
+# 构建限制
+# GitHub Pages 有构建时间限制，建议优化构建速度
+incremental: false
+profile: false
+strict_front_matter: true
 
 # 集合配置
 collections:
@@ -45,7 +59,7 @@ defaults:
 
 # 社交链接配置
 social:
-  github: "your-github-username"       # GitHub 用户名 - 请替换为你的GitHub用户名
+  github: "lyh"                          # GitHub 用户名 - 已配置
   twitter: ""                            # Twitter 用户名（可选）
   linkedin: ""                           # LinkedIn 用户名（可选）
 
