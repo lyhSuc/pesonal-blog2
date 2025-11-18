@@ -6,7 +6,8 @@ description: "一个专注于技术分享和个人成长的现代化博客"  # �
 author: "博客作者"                      # 作者名称
 email: "blog@example.com"              # 联系邮箱
 baseurl: ""                            # 子路径（如果有）
-url: "https://lyh.github.io" # GitHub Pages 地址 - 已配置为个人站点
+url: "https://lyhSuc.github.io" # GitHub Pages 地址 - 项目站点
+baseurl: "/pesonal-blog2"    # 项目站点需要设置子路径
 
 # 构建设置
 markdown: kramdown                     # Markdown 解析器
@@ -59,7 +60,7 @@ defaults:
 
 # 社交链接配置
 social:
-  github: "lyh"                          # GitHub 用户名 - 已配置
+  github: "lyhSuc"                       # GitHub 用户名 - 已更新
   twitter: ""                            # Twitter 用户名（可选）
   linkedin: ""                           # LinkedIn 用户名（可选）
 
